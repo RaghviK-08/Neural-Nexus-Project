@@ -14,7 +14,7 @@
 
 *Eliminate canteen food waste and protect kitchen margins using context-aware meal forecasting—factoring in campus schedules, weather shifts, menu popularity, and live student headcount.*
 
-**[🚀 Launch Live Demo](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)** · **[✨ Key Features](#user-content--core-features)** · **[🧠 Forecasting Logic](#user-content--how-the-forecasting-engine-works)** · **[📁 Project Structure](#user-content--repository-structure)**
+**[🚀 Launch Live Demo](https://raghvik-08.github.io/Neural-Nexus-Project/)** · **[✨ Key Features](#user-content--core-features)** · **[🧠 Forecasting Logic](#user-content--how-the-forecasting-engine-works)** · **[📁 Project Structure](#user-content--repository-structure)**
 
 </div>
 
