@@ -1,0 +1,4 @@
+meal_type,dish_name,calories_kcal,protein_g,carbs_g,fat_g,fiber_g,avg_weight_kg
+Breakfast,Idli Vada Sambar Set,380,11,64,9,6,0.35
+Lunch,Campus Meals Thali,620,18,88,18,8,0.48
+Dinner,Chapati Dal Sabzi Combo,510,16,74,14,7,0.42
