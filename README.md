@@ -6,7 +6,7 @@
 **AI-Powered Food Waste & Meal Demand Forecaster for Smart Campus Dining**
 
 [![Hackathon](https://img.shields.io/badge/ACM_BMSCE_Hackathon-Track_4_%C2%B7_PS_05-ec4899?style=for-the-badge)](https://github.com)
-[![Team](https://img.shields.io/badge/Team-AI_Bandits-7e22ce?style=for-the-badge))
+[![Team](https://img.shields.io/badge/Team-AI_Bandits-7e22ce?style=for-the-badge)
 [![Domain](https://img.shields.io/badge/Domain-ClimateTech_%26_Sustainability-10b981?style=for-the-badge)](https://github.com)
 [![Stack](https://img.shields.io/badge/Built_With-HTML5_%C2%B7_Tailwind_%C2%B7_Chart.js-0ea5e9?style=for-the-badge)](https://github.com)
 
