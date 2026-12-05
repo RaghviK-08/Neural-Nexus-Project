@@ -14,12 +14,13 @@
 
 *Eliminate canteen food waste and protect kitchen margins using context-aware meal forecasting—factoring in campus schedules, weather shifts, menu popularity, and live student headcount.*
 
-[🚀 Launch Live Demo](#-getting-started) · [✨ Key Features](#-core-features) · [🧠 Forecasting Logic](#-how-the-forecasting-engine-works) · [📁 Project Structure](#-repository-structure)
+**[🚀 Launch Live Demo](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/)** · **[✨ Key Features](#user-content--core-features)** · **[🧠 Forecasting Logic](#user-content--how-the-forecasting-engine-works)** · **[📁 Project Structure](#user-content--repository-structure)**
 
 </div>
 
 ---
 
+<a id="problem"></a>
 ## 🌍 The Problem
 
 University canteens and campus dining halls rely on **static historical averages** or gut-feel estimates when prepping daily meals. Because campus footfall fluctuates wildly due to **exam weeks, rainy afternoons, lab schedules, and college fests**, kitchens face two costly outcomes:
@@ -29,12 +30,14 @@ University canteens and campus dining halls rely on **static historical averages
 
 ---
 
+<a id="solution"></a>
 ## 💡 Our Solution: DemanDish
 
 **DemanDish** bridges the gap between raw campus context and actionable kitchen execution. Instead of giving kitchen staff abstract data science charts, DemanDish translates multi-variable campus signals into **exact gram- and liter-level ingredient prep sheets** before cooking begins.
 
 ---
 
+<a id="features"></a>
 ## ✨ Core Features
 
 | Feature | What It Does | Kitchen & Campus Impact |
@@ -48,6 +51,7 @@ University canteens and campus dining halls rely on **static historical averages
 
 ---
 
+<a id="logic"></a>
 ## 🧠 How the Forecasting Engine Works
 
 DemanDish computes recommended kitchen portions using a multi-factor demand pipeline:
