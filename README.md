@@ -54,6 +54,7 @@ University canteens and campus dining halls rely on **static historical averages
 <a id="logic"></a>
 ## 🧠 How the Forecasting Engine Works
 
+
 DemanDish computes recommended kitchen portions using a multi-factor demand pipeline:
 
 ```text
@@ -73,3 +74,17 @@ DemanDish computes recommended kitchen portions using a multi-factor demand pipe
 │ • Dal / Gravy (L)    │     └───────────────────────────────────────────┘
 │ • Rotis / Snacks(pcs)│
 └──────────────────────┘
+```
+
+<a id="structure"></a>
+## 📁 Project Structure
+
+```text
+Neural-Nexus-Project/
+├── index.html          # Animated landing page ("Predict, prep, profit.") with Launch Forecaster CTA
+├── dashboard.html      # Interactive demand forecaster, kitchen prep sheet, charts & nutrition card
+└── README.md           # Project overview, forecasting pipeline, and setup instructions
+```
+
+DemanDish computes recommended kitchen portions using a multi-factor demand pipeline:
+
