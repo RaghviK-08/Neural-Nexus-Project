@@ -14,7 +14,7 @@
 
 *Eliminate canteen food waste and protect kitchen margins using context-aware meal forecasting—factoring in campus schedules, weather shifts, menu popularity, and live student headcount.*
 
-**[🚀 Launch Live Demo](https://raghvik-08.github.io/Neural-Nexus-Project/)** · **[✨ Key Features](#user-content--core-features)** · **[🧠 Forecasting Logic](#user-content--how-the-forecasting-engine-works)** · **[📁 Project Structure](#user-content--repository-structure)**
+**[🚀 Launch Live Demo](https://raghvik-08.github.io/Neural-Nexus-Project/)** · **[✨ Key Features](#user-content--core-features)** · **[🧠 Forecasting Logic](#user-content--how-the-forecasting-engine-works)** · **[📁 Project Structure](#project-structure)**
 
 </div>
 
@@ -53,6 +53,14 @@ University canteens and campus dining halls rely on **static historical averages
 
 <a id="logic"></a>
 ## 🧠 How the Forecasting Engine Works
+## 📁 Project Structure
+
+```text
+Neural-Nexus-Project/
+├── index.html          # Hero landing page ("Predict, prep, profit.") with Launch Forecaster CTA
+├── dashboard.html      # Interactive demand forecaster, kitchen prep sheet, charts & nutrition card
+└── README.md           # Project overview, forecasting engine, and setup instructions
+```
 
 DemanDish computes recommended kitchen portions using a multi-factor demand pipeline:
 
