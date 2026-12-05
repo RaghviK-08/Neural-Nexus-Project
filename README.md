@@ -1,66 +1,71 @@
-# DemanDish — Predict, Prep, Profit.
+<div align="center">
 
-Smart campus dining intelligence built for **ACM BMSCE Hackathon — Neural Nexus 2026** (**Track 4 · PS 05**). **DemanDish** helps campus canteens reduce surplus food waste, avoid stockouts, and protect kitchen margins through context-aware meal demand forecasting.
+# 🍽️ DemanDish
+### *✦ Predict, Prep, Profit.*
 
-## Why DemanDish?
+**AI-Powered Food Waste & Meal Demand Forecaster for Smart Campus Dining**
 
-Campus canteen demand rarely stays flat from day to day. Rainy weather keeps students on campus during lunch, exam weeks reduce footfall, and fests or hackathons create sudden demand spikes. Cooking from an unadjusted rolling average often causes either heavy leftovers or early sell-outs.
+[![Hackathon](https://img.shields.io/badge/ACM_BMSCE_Hackathon-Track_4_%C2%B7_PS_05-ec4899?style=for-the-badge)](https://github.com)
+[![Team](https://img.shields.io/badge/Team-Neural_Nexus-7e22ce?style=for-the-badge)](https://github.com)
+[![Domain](https://img.shields.io/badge/Domain-ClimateTech_%26_Sustainability-10b981?style=for-the-badge)](https://github.com)
+[![Stack](https://img.shields.io/badge/Built_With-HTML5_%C2%B7_Tailwind_%C2%B7_Chart.js-0ea5e9?style=for-the-badge)](https://github.com)
 
-**DemanDish** bridges forecasting and day-to-day kitchen execution by combining:
+---
 
-* **Context-driven demand adjustments** for campus headcount scale, day of the week, weather, schedule/event, meal slot, and dish selection.
-* **A tunable kitchen safety buffer** (`0%` to `+10%`) to balance zero-waste goals against peak-service cushioning.
-* **Actionable kitchen outputs**, including scaled ingredient/portion prep quantities, food waste, $\text{CO}_2\text{e}$, and cost savings estimates, plus per-serving nutrition and batch sufficiency checks.
+*Eliminate canteen food waste and protect kitchen margins using context-aware meal forecasting—factoring in campus schedules, weather shifts, menu popularity, and live student headcount.*
 
-## Key Features
+[🚀 Launch Live Demo](#-getting-started) · [✨ Key Features](#-core-features) · [🧠 Forecasting Logic](#-how-the-forecasting-engine-works) · [📁 Project Structure](#-repository-structure)
 
-* **Landing-to-Dashboard Experience (`index.html` -> `dashboard.html`):** Opens into an animated hero landing page with instant launch via the **Launch Forecaster** button or the `Enter` key, plus one-click **Home** navigation back from the dashboard.
-* **One-Click Scenario Presets:** Quickly test *Normal Campus Day*, *Rainy Lunch Surge*, *Exam Week Dip*, and *Fest / Campus Event* configurations.
-* **Granular Context Controls:** Adjust campus diner scale (`~800`, `~2,000`, or `~2,800`), day of week (`Mon`–`Sat`), weather condition, campus schedule/event, meal slot (`Breakfast`, `Lunch`, `Snacks`, `Dinner`), dish choice, and safety buffer (`0%`–`+10%`).
-* **Dynamic Kitchen Prep Sheet & Impact Metrics:** Automatically scales recipe/portion requirements to the recommended prep target and estimates daily food saved, $\text{CO}_2\text{e}$ avoided, and cost saved.
-* **Interactive Charts & Theme Support:** Toggle between *7-Day Trend* and *Meal Slots*, switch between *Bar* and *Line* visualizations, isolate series via the chart legend, and toggle between light and dark themes.
-* **Meal Nutrition & Sufficiency Snapshot:** Displays calories, protein, carbohydrates, fat, and fiber per serving alongside health and prep-sufficiency indicators.
+</div>
 
-## Repository Structure
+---
+
+## 🌍 The Problem
+
+University canteens and campus dining halls rely on **static historical averages** or gut-feel estimates when prepping daily meals. Because campus footfall fluctuates wildly due to **exam weeks, rainy afternoons, lab schedules, and college fests**, kitchens face two costly outcomes:
+
+1. **Over-Preparation (Food Waste & Margin Loss):** Unsold rice, sambar, chapatis, and snacks end up in landfills—wasting money, water, and increasing Scope 3 methane/CO₂e emissions.
+2. **Under-Preparation (Stockouts & Long Queues):** Sudden surges (like rainy lunch hours or hackathons) cause popular dishes to run out early, hurting student satisfaction.
+
+---
+
+## 💡 Our Solution: DemanDish
+
+**DemanDish** bridges the gap between raw campus context and actionable kitchen execution. Instead of giving kitchen staff abstract data science charts, DemanDish translates multi-variable campus signals into **exact gram- and liter-level ingredient prep sheets** before cooking begins.
+
+---
+
+## ✨ Core Features
+
+| Feature | What It Does | Kitchen & Campus Impact |
+| :--- | :--- | :--- |
+| **🎯 Context-Aware Forecast Engine** | Adjusts 7-day rolling baselines across **5 real-time variables**: Campus Scale, Day of Week, Weather, Campus Events, and Dish Choice. | Prevents blind over-cooking during Exam Weeks (`-22%`) and prepares for Fest surges (`+32%`). |
+| **🛡️ Interactive Kitchen Safety Buffer** | Real-time `0%` to `+10%` cushion slider with instant visual feedback (`Sufficient`, `Insufficient Prep`, or `Over-Prepared`). | Lets chefs balance zero-waste goals against peak-hour stockout risk. |
+| **📋 Automated Kitchen Prep Sheet** | Converts predicted plate counts into exact raw ingredient weights (`kg`, `L`, `pcs`) tailored to the selected dish. | Eliminates mental math for cooks prepping batter, dough, rice, and gravies. |
+| **🌱 Daily Sustainability & Cost Tracker** | Calculates **Food Saved (`kg`)**, **CO₂e Avoided (`kg`)**, and **Daily Cost Savings (`₹`)** compared to naive static prep. | Quantifies environmental ROI and protects canteen operating margins. |
+| **🥗 Meal Nutrition & Sufficiency Audit** | Evaluates per-serving **Calories, Protein, Carbs, Fat, and Fiber** against daily dietary reference targets. | Helps dining managers balance healthy menus (e.g., *Millet Bowl*, *Moong Chilla*) with student demand. |
+| **📊 Interactive Multi-View Analytics** | Switch seamlessly between **7-Day Weekly Trends** vs. **Meal Slots** and **Bar** vs. **Line** charts with Dark/Light mode support. | Compares *Baseline*, *Predicted Demand*, *Observed Actuals*, and *Recommended Prep* at a glance. |
+
+---
+
+## 🧠 How the Forecasting Engine Works
+
+DemanDish computes recommended kitchen portions using a multi-factor demand pipeline:
 
 ```text
-Neural-Nexus-Project/
-├── index.html          # Animated landing page ("Predict, prep, profit.")
-├── dashboard.html      # Interactive demand forecaster, prep sheet, charts & nutrition card
-└── README.md           # Project overview, features, and run instructions
-```
-
-## Quick Start
-
-### Option 1: Open Directly in a Browser
-
-1. Clone or download the `RaghviK-08/Neural-Nexus-Project` repository.
-2. Double-click `index.html` (or open it in Chrome, Edge, Firefox, or Safari).
-3. Click **Launch Forecaster**—or press `Enter`—to open `dashboard.html`.
-
-### Option 2: Run via a Local Static Server or GitHub Pages
-
-* **VS Code Live Server:** Open the project folder in VS Code and launch `index.html` with Live Server.
-* **Python HTTP Server:**
-
-  
-```bash
-  python -m http.server 8000
-  
-```
-
-  Then visit `http://localhost:8000/index.html` in your browser.
-* **GitHub Pages:** Host the repository from the branch and root folder containing `index.html` and `dashboard.html`.
-
-## Demo Walkthrough
-
-1. Start on `index.html` to showcase the problem framing and click **Launch Forecaster**.
-2. On `dashboard.html`, select **Normal Campus Day** to establish the baseline, predicted demand, recommended prep, and kitchen prep sheet.
-3. Click **Rainy Lunch Surge** or **Fest / Campus Event** (or adjust the **Safety Buffer** slider) to show how predicted plates, ingredient quantities, and waste/cost savings update in real time.
-4. Switch the chart between **7-Day Trend** and **Meal Slots** (or **Bar** and **Line**), and inspect the **Meal Nutrition, Health & Sufficiency** card for the selected dish.
-
-## Team & Hackathon Context
-
-* **Team:** Neural Nexus
-* **Event:** ACM BMSCE Hackathon — Neural Nexus 2026
-* **Track & Problem Statement:** Track 4 · PS 05 (Smart Campus Dining & Food Waste Reduction)# Neural-Nexus-Project
+┌──────────────────────┐     ┌───────────────────────────────────────────┐
+│  7-Day Slot Baseline │ ──▶ │           Context Multipliers             │
+│ (Breakfast / Lunch / │     │ • Campus Scale (800 / 2,000 / 2,800)      │
+│   Snacks / Dinner)   │     │ • Day of Week (Mon–Sat attendance curve)  │
+└──────────────────────┘     │ • Weather (Pleasant, Sunny, Rainy, Storm) │
+                             │ • Schedule (Regular, Exam, Fest, Hack)    │
+                             │ • Dish Popularity Factor                  │
+                             └─────────────────────┬─────────────────────┘
+                                                   │
+                                                   ▼
+┌──────────────────────┐     ┌───────────────────────────────────────────┐
+│  Kitchen Prep Sheet  │ ◀── │         Recommended Prep Target           │
+│ • Rice / Batter (kg) │     │   Predicted Demand × (1 + Safety Buffer)  │
+│ • Dal / Gravy (L)    │     └───────────────────────────────────────────┘
+│ • Rotis / Snacks(pcs)│
+└──────────────────────┘
